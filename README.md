@@ -24,3 +24,8 @@ Proyecto final individual de Programación Web (ITLA). Gestión de tiendas y tí
 
 ## Nota sobre el esquema
 Se utiliza el archivo original Base Datos Libreria.sql entregado por el docente. El repositorio conserva la estructura de las tres tablas requeridas (tiendas, titulos y publicadores), con motor InnoDB y codificación utf8mb4 para compatibilidad moderna. Importa los registros del archivo entregado por el docente por separado. Los identificadores de texto mantienen sus ceros iniciales. Las restantes tablas no son necesarias para este CRUD.
+
+## Aplicación publicada
+https://bookmanagerpedroeusebio.freehosting.dev
+
+Base remota importada en InfinityFree y CRUD de tiendas y títulos comprobado (crear, consultar, editar y eliminar); registros temporales retirados al finalizar las pruebas.

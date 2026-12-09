@@ -1,0 +1,1 @@
+const search=document.getElementById('tableSearch');if(search)search.addEventListener('input',()=>{const q=search.value.toLocaleLowerCase();document.querySelectorAll('#records tbody tr').forEach(row=>{row.hidden=!row.textContent.toLocaleLowerCase().includes(q);});});

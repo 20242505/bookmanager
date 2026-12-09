@@ -23,4 +23,4 @@ Proyecto final individual de Programación Web (ITLA). Gestión de tiendas y tí
 5. Visitar el subdominio HTTPS y probar alta, lectura, actualización y eliminación de ambos módulos.
 
 ## Nota sobre el esquema
-El enunciado no incluye el archivo SQL original: se proporciona un esquema compatible con los nombres de tablas requeridos, con datos ficticios. Si el profesor suministra otro esquema, adaptar las columnas y tipos del modelo a ese archivo. Los datos públicos deben ser únicamente de demostración.
+Se utiliza el archivo original Base Datos Libreria.sql entregado por el docente. El repositorio conserva la estructura de las tres tablas requeridas (tiendas, titulos y publicadores), con motor InnoDB y codificación utf8mb4 para compatibilidad moderna. Importa los registros del archivo entregado por el docente por separado. Los identificadores de texto mantienen sus ceros iniciales. Las restantes tablas no son necesarias para este CRUD.
